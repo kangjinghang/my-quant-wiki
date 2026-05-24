@@ -1,0 +1,322 @@
+[
+  {
+    "type": "contradiction",
+    "title": "季度超预期定义的内在矛盾",
+    "description": "华创金工坦诚承认其\"季度业绩超预期\"的定义实质上很大比例筛选出的是\"业绩同比大幅增长\"的股票（因上期基数极小），而非真正的分析师预期差。这构成了策略核心逻辑（预期差）与实际操作（买入高增长股）之间的内在矛盾。是否需要创建一个专门的查询页面来追踪\"超预期vs高增长\"的区分问题？",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804081006]一致预期及业绩超预期深度解析.md",
+    "affectedPages": [
+      "wiki/concepts/ye-ji-chao-yu-qi.md",
+      "wiki/concepts/chao-yu-qi-liang-hua-xuan-gu-ce-lue.md"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-1",
+    "resolved": true,
+    "createdAt": 1779383686126,
+    "resolvedAction": "Created: wiki/queries/-2026-05-21.md"
+  },
+  {
+    "type": "missing-page",
+    "title": "A股市场制度与交易规则",
+    "description": "文档中涉及A股业绩预告/快报的预披露制度、涨跌停限制、停复牌规则等市场制度细节，这些内容对理解策略背景至关重要。是否需要创建一个\"A股市场制度\"概念页面来系统记录这些交易规则？",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804081006]一致预期及业绩超预期深度解析.md",
+    "affectedPages": [
+      "wiki/concepts/ye-ji-yu-gao-yu-ye-ji-kuai-bao.md",
+      "wiki/concepts/chao-yu-qi-liang-hua-xuan-gu-ce-lue.md"
+    ],
+    "searchQueries": [
+      "A股业绩预告披露规则 创业板主板中小板",
+      "中国股市信息披露制度 定期报告",
+      "A股涨跌停停复牌交易规则"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-2",
+    "resolved": true,
+    "createdAt": 1779383686126,
+    "resolvedAction": "Created: wiki/concepts/a-2026-05-21.md"
+  },
+  {
+    "type": "suggestion",
+    "title": "策略实盘跟踪与后续改进研究",
+    "description": "该策略仅在2018年之前的回测中验证，距今已有较长时间。建议寻找华创金工或类似机构发布的后续研究报告，了解策略在2018年以后的实际表现及改进情况。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804081006]一致预期及业绩超预期深度解析.md",
+    "affectedPages": [
+      "wiki/concepts/chao-yu-qi-liang-hua-xuan-gu-ce-lue.md"
+    ],
+    "searchQueries": [
+      "华创金工 业绩超预期策略 后续报告 2019 2020",
+      "业绩超预期量化选股策略 实盘表现 更新",
+      "分析师预期差因子 A股 有效性 最新研究"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-3",
+    "resolved": true,
+    "createdAt": 1779383686126,
+    "resolvedAction": "Created: wiki/queries/-2026-05-21.md"
+  },
+  {
+    "type": "missing-page",
+    "title": "Matlab工具页面",
+    "description": "Matlab在可转债定价模型中作为数值计算工具被使用。分析中将其标记为\"边缘角色\"，是否需要为其创建独立实体页面值得商榷。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804162240]东北固收李勇转债专题可转债定价模型研究.md",
+    "affectedPages": [
+      "wiki/entities/matlab.md"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-4",
+    "resolved": true,
+    "createdAt": 1779383812152,
+    "resolvedAction": "Created: wiki/concepts/matlab-2026-05-21.md"
+  },
+  {
+    "type": "suggestion",
+    "title": "可转债定价策略回测扩展",
+    "description": "当前模型仅基于11只个券约2周的样本外测试，证据强度有限。建议追踪是否有后续研究对同一模型进行更大规模、更长时间的回测验证，以增强结论的可靠性。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804162240]东北固收李勇转债专题可转债定价模型研究.md",
+    "affectedPages": [
+      "wiki/concepts/ke-zhuan-zhai-ding-jia-mo-xing.md"
+    ],
+    "searchQueries": [
+      "可转债定价模型回测 东北证券 李勇 2018 2019",
+      "可转债理论价格套利策略 回测结果",
+      "convertible bond pricing model China backtest out-of-sample"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-5",
+    "resolved": true,
+    "createdAt": 1779383812152,
+    "resolvedAction": "Created: wiki/queries/-2026-05-21.md"
+  },
+  {
+    "type": "suggestion",
+    "title": "超预期策略与定价模型策略的对比分析",
+    "description": "维基现已包含两个量化策略（超预期选股和可转债定价套利），二者从不同维度寻找市场定价偏差。建议未来创建一个对比页面，系统分析两种策略的逻辑差异、适用场景和收益风险特征。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201804162240]东北固收李勇转债专题可转债定价模型研究.md",
+    "affectedPages": [
+      "wiki/comparisons/chao-yu-qi-vs-ding-jia-mo-xing.md"
+    ],
+    "searchQueries": [
+      "量化选股策略对比 基本面预期差 衍生品定价偏差",
+      "超预期策略 可转债套利 风险收益特征比较",
+      "quantitative strategy comparison earnings surprise convertible bond arbitrage"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-6",
+    "resolved": true,
+    "createdAt": 1779383812152,
+    "resolvedAction": "Created: wiki/queries/-2026-05-21.md"
+  },
+  {
+    "type": "missing-page",
+    "title": "业绩超预期页面更新",
+    "description": "现有词条`ye-ji-chao-yu-qi`（业绩超预期）需要更新以反映新来源的核心发现：非对称盈余惯性（仅正向超预期有效、负向无效）以及基于分析师预期差的季度超预期新定义。建议将本来源添加至该页面的sources字段，并补充非对称效应与季度超预期改进定义的内容。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201806060856]季度超预期再构建及业绩超预期因子分析.md",
+    "affectedPages": [
+      "wiki/concepts/ye-ji-chao-yu-qi.md"
+    ],
+    "searchQueries": [
+      "A股业绩超预期非对称效应 分析师行为偏差 盈余惯性",
+      "quarterly earnings surprise China A-share analyst behavior",
+      "PEAD asymmetry emerging markets analyst optimism bias"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-7",
+    "resolved": true,
+    "createdAt": 1779383975064,
+    "resolvedAction": "Created: wiki/concepts/-2026-05-21.md"
+  },
+  {
+    "type": "missing-page",
+    "title": "一致预期页面更新",
+    "description": "现有词条`yi-zhi-yu-qi`（一致预期）需要补充关于时间窗口选取（报告前后截取最新预期）、中位数计算方法以及覆盖率特征（月历效应、沪深300与中证500差异）的讨论内容。这些是本来源对一致预期计算细节的重要补充。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201806060856]季度超预期再构建及业绩超预期因子分析.md",
+    "affectedPages": [
+      "wiki/concepts/yi-zhi-yu-qi.md"
+    ],
+    "searchQueries": [
+      "分析师一致预期时间窗口 中位数计算 覆盖率月历效应",
+      "analyst consensus forecast timing window China A-share coverage",
+      "一致预期因子覆盖率 分析师跟踪数量"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-8",
+    "resolved": true,
+    "createdAt": 1779383975064,
+    "resolvedAction": "Created: wiki/concepts/-2026-05-21.md"
+  },
+  {
+    "type": "suggestion",
+    "title": "ESP与SUE因子覆盖度提升方案",
+    "description": "新来源揭示了ESP和SUE因子在A股市场的覆盖度瓶颈问题（沪深300仅68%，中证500仅36%），这对实际指数增强策略构成严重制约。后续研究可探索：1) 放松最低机构数要求的权衡分析；2) 对未覆盖股票采用替代信号（如财务指标同比超预期）；3) 机器学习方法预测缺失值。同时，每月换仓的实操交易成本（滑点、冲击成本、印花税）对因子纯超额收益的侵蚀程度需要进一步量化。",
+    "sourcePath": "D:/workspace/github/my-quant-wiki/raw/sources/scheduled-import/[201806060856]季度超预期再构建及业绩超预期因子分析.md",
+    "affectedPages": [
+      "wiki/concepts/esp-yin-zi.md",
+      "wiki/concepts/sue-yin-zi.md"
+    ],
+    "searchQueries": [
+      "量化因子覆盖率提升方法 指数增强空仓处理",
+      "earnings surprise factor coverage missing data imputation quant strategy",
+      "A股因子覆盖度 分析师预测缺失 替代信号"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-9",
+    "resolved": true,
+    "createdAt": 1779383975064,
+    "resolvedAction": "Created: wiki/queries/espsue-2026-05-21.md"
+  },
+  {
+    "type": "confirm",
+    "title": "修复 concepts/alpha-chuan-dao-lian.md 中的失效链接",
+    "description": "Broken link: [[开源证券金融工程团队]] — target page not found.",
+    "affectedPages": [
+      "concepts/alpha-chuan-dao-lian.md"
+    ],
+    "options": [
+      {
+        "label": "打开编辑",
+        "action": "open:concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "删除页面",
+        "action": "delete:D:/workspace/github/my-quant-wiki/wiki/concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "跳过",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-10",
+    "resolved": false,
+    "createdAt": 1779474671613
+  },
+  {
+    "type": "confirm",
+    "title": "修复 concepts/alpha-chuan-dao-lian.md 中的失效链接",
+    "description": "Broken link: [[极端收益后动量效应]] — target page not found.",
+    "affectedPages": [
+      "concepts/alpha-chuan-dao-lian.md"
+    ],
+    "options": [
+      {
+        "label": "打开编辑",
+        "action": "open:concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "删除页面",
+        "action": "delete:D:/workspace/github/my-quant-wiki/wiki/concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "跳过",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-11",
+    "resolved": false,
+    "createdAt": 1779474672892
+  },
+  {
+    "type": "confirm",
+    "title": "修复 concepts/alpha-chuan-dao-lian.md 中的失效链接",
+    "description": "Broken link: [[开源证券金融工程团队]] — target page not found.",
+    "affectedPages": [
+      "concepts/alpha-chuan-dao-lian.md"
+    ],
+    "options": [
+      {
+        "label": "打开编辑",
+        "action": "open:concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "删除页面",
+        "action": "delete:D:/workspace/github/my-quant-wiki/wiki/concepts/alpha-chuan-dao-lian.md"
+      },
+      {
+        "label": "跳过",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-12",
+    "resolved": false,
+    "createdAt": 1779474673843
+  }
+]

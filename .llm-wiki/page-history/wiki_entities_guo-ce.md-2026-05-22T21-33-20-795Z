@@ -1,0 +1,65 @@
+---
+type: entity
+title: 郭策
+created: 2022-08-30
+updated: 2026-05-22
+tags: ["量化研究员", "人物", "分析师", "中银证券", "研究员", "量化", "债券基金", "量化研究", "风格轮动", "ESG", "多因子选股", "中银国际证券", "中银金工", "行业轮动"]
+related: ["zhong-yin-liang-hua-tuan-dui", "gui-mo-xiao-ying", "zhi-shu-zeng-qiang-ce-lue", "barra-cne5-mo-xing", "hu-shen-300-zhi-shu", "liang-hua-yu-zhu-guan-fen-xi-de-dui-li-tong-yi", "xing-ye-lun-dong", "huang-meng-jia", "li-teng", "zhai-ji-shou-yi-chai-jie-mo-xing", "feng-ge-lun-dong", "ying-li-yu-qi-bu-ke-xian-xing-wai-tui", "zhong-yin-liang-hua", "luo-yu-shan", "esg-zong-he-ping-jia-yin-zi", "zhai-ji-xin-yong-cai-lei-shi-bie", "chao-e-shou-yi-hui-che-fa", "yi-chang-zhi-fa", "liang-duan-suo-jin-fa", "fen-shu-yan-chang-ji-zhi", "zhai-ji-cai-lei-shi-bie-mo-xing", "xing-zhuang-ju-li-fa", "fu-he-da-fen-fa", "gao-jing-qi-hang-ye-lun-dong-ce-lue", "sheng-yu-shou-yi-mo-xing", "xiang-dui-gu-zhi-pao-mo", "cai-bao-yin-zi-gou-jian-kuang-jia", "yin-zi-ju-lei-you-xuan", "pb-roe-zhong-xing-hua", "gao-pin-zhai-ji-pai-lei-xi-tong", "jing-qi-du-xuan-gu-yin-zi", "mao-ding-fan-zhuan-yin-zi", "zhong-yin-guo-ji-zheng-quan", "wei-zheng-wei-qing-xu-yin-zi", "zhong-yin-jin-rong-gong-cheng-tuan-dui", "jing-qi-duo-yin-zi-xing-ye-lun-dong", "zhong-yin-jin-gong-tuan-dui", "jia-zhi-mang-qu-jue-jin-yin-zi"]
+sources: ["[202009111816", "[202011040800", "[202101060800", "[202102191748", "[202107132204", "[202107160936", "[202109300908", "[202110072139", "[202110172030", "[202202071943", "[202206052130", "[202206081947", "[202206182243", "[202208101221", "[202208172102", "[202208251200", "[202208302305", "[202209042055", "[202209182112", "[202210162038", "[202210202038", "[202303262148"]", "[202303262148]"]
+---
+# 郭策
+
+**类型**：证券分析师 / 金融工程研究员
+**所属机构**：[[zhong-yin-guo-ji-zheng-quan|中银国际证券]]
+**所属团队**：[[zhong-yin-liang-hua-tuan-dui|中银量化团队]]（[[zhong-yin-jin-rong-gong-cheng-tuan-dui|中银金融工程团队]] / [[zhong-yin-jin-gong-tuan-dui|中银金工团队]]）
+
+## 简介
+
+郭策是[[zhong-yin-liang-hua-tuan-dui|中银量化团队]]（[[zhong-yin-jin-rong-gong-cheng-tuan-dui|中银金融工程团队]]）的核心研究员/分析师，中银行业轮动系列报告及中银量化多因子选股系列报告的主要作者之一。研究方向聚焦于基于盈利预期的量化行业轮动策略，提出了"三类景气度因子"框架和"极端估值保护"机制。2023年发布《价值盲区掘金因子——纳入市场定价效率》报告，构建了[[jia-zhi-mang-qu-jue-jin-yin-zi|价值盲区掘金因子]]（F_value）。
+
+## 研究方向
+
+- 多因子选股与因子挖掘
+- 行业轮动策略（尤其是基于盈利预期的量化行业轮动）
+- 市场情绪量化
+- 动量与反转效应
+- 估值保护机制（含极端估值保护）
+- 集成学习技术在多因子复合框架中的应用
+- 超预期因子与市场定价效率
+
+## 主要研究贡献
+
+### 多因子选股系列
+
+作为核心作者参与中银量化多因子选股系列研究报告，与[[li-teng|李腾]]为该系列报告的共同作者，涵盖基本面财报因子构建、盈利景气度因子、锚定反转因子及集成学习多因子复合框架等方向。
+
+#### 景气度选股因子
+
+《如何构建景气度选股因子？——中银量化多因子选股系列（二）》的核心作者。在该报告中系统阐述了基于分析师一致预期数据构建[[jing-qi-du-xuan-gu-yin-zi|景气度选股因子]]的完整框架，并提出[[fen-xi-shi-yu-ce-ji-jie-xiao-ying|分析师预测季节效应]]、[[fy3-xiao-ying|FY3效应]]等实证发现，以及基于[[yin-zi-ju-lei-you-xuan-kuang-jia|因子聚类优选框架]]的复合因子构建方法。
+
+#### 锚定反转因子
+
+与[[li-teng|李腾]]联合署名发表《锚定反转因子构建与增强——中银量化多因子选股系列（三）》（2022年9月）。该报告提出了基于行为金融学的[[mao-ding-fan-zhuan-yin-zi|锚定反转因子]]，并运用[[yin-zi-ju-lei-you-xuan-kuang-jia|因子聚类优选框架]]进行因子增强。
+
+#### 集成学习多因子复合框架
+
+参与《如何基于集成学习技术优化多因子复合框架——中银量化多因子选股系列（四）》（2022年10月）的研究工作，探索集成学习技术在多因子选股复合框架中的应用与优化。
+
+#### 价值盲区掘金因子
+
+2023年发布《价值盲区掘金因子——纳入市场定价效率》（中银量化多因子选股系列之六），构建了[[jia-zhi-mang-qu-jue-jin-yin-zi|价值盲区掘金因子]]（F_value）。主要贡献包括：
+
+- 提出"超预期+定价不充分"双条件因子构建框架
+- 系统比较了SUE0与SUE1两种标准化超预期因子模式
+- 引入[[he-xin-li-run-yu-gai-jin-ying-ye-li-run|核心利润（张新民，2014）与营业利润（Ball，2015）]]两种改良利润口径进行SUE因子对比测试
+- 将换手率波动率重新解释为"市场定价充分度"指标
+
+### 行业轮动系列
+
+#### 未证伪情绪因子与行业动量策略
+
+代表作《如何把握市场未证伪情绪构建行业动量策略——中银行业轮动系列（六）》的主要作者。在该研究中首创[[wei-zheng-wei-qing-xu-yin-zi|未证伪情绪因子]]，并构建了四重改进的行业动量策略。
+
+#### 估值泡沫保护的高景气行业轮动策略
+
+参与《估值泡沫保护的高景气行业轮动策略——中银量化行业轮动系列（七）》的研究工作，提出基于盈利预期的量化行业轮动策略，构建了"三类景气度因子"框架，并引入[[xiang-dui-gu-zhi-pao-mo|相对估值泡沫]]保护机制以实现[[gao-jing-qi-hang-ye-lun-dong-ce-lue|高景气行业轮动策略]]的极端估值保护。

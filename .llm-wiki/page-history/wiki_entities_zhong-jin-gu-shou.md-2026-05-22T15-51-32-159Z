@@ -1,0 +1,37 @@
+---
+type: entity
+title: 中金固收
+created: 2019-05-19
+updated: 2022-08-14
+tags: ["研究团队", "中金公司", "固定收益", "可转债", "量化", "量化研究", "机构", "券商研究团队"]
+related: ["yang-bing", "fang-duo", "ji-jiang-fan", "ke-zhuan-zhai-ding-jia-mo-xing", "dong-bei-gu-shou", "hua-chuang-jin-gong", "ke-zhuan-zhai", "ke-zhuan-zhai-ce-lve-hui-ce-kuang-jia", "wu-ruo-lei", "chen-jian-heng", "xin-quan-ding-wei-fang-fa", "luo-fan"]
+sources: ["[201811221706", "[201905191753"]中金固收可转债简易的转债策略测试框架以及python实现方法201905.md", "[201907291729]中金固收可转债转债基金择时择券能力如何区分及Python实现方法2019.md", "[202208141421]中金转债量化策略框架20与Python实现.md"]
+---
+# 中金固收
+
+## 概述
+
+中金公司旗下固定收益研究团队，专注于可转债交易策略回测框架及Python量化工具开发。团队在2019年至2022年间持续迭代可转债量化策略框架，形成了从基础回测到策略合成、赎回处理的完整工具链。
+
+## 研究成果时间线
+
+| 时间 | 报告 | 核心贡献 |
+|------|------|----------|
+| 2019年5月 | 《简易的转债策略测试框架》 | 建立[[ke-zhuan-zhai-ce-lve-hui-ce-kuang-jia|可转债策略回测框架]]1.0，模块化Python架构 |
+| 2019年7月 | 《转债基金择时择券能力如何区分及Python实现方法》 | 引入[[cl-gui-yin-mo-xing|CL模型]]进行转债基金归因分析 |
+| 2022年8月 | 《转债量化策略框架2.0与Python实现》 | 框架2.0升级，新增[[ce-lve-he-cheng|策略合成]]和[[shu-hui-chu-li-ji-zhi|赎回处理]]功能 |
+
+## 核心研究人员
+
+- [[yang-bing|杨冰]] — 分析员，SAC编号S0080515120002，SFC CE Ref: BOM868
+- [[fang-duo|房铎]] — 联系人，SAC编号S0080519110001
+- [[luo-fan|罗凡]] — 联系人，SAC编号S0080522070003（2022年新增）
+- [[chen-jian-heng|陈健恒]] — 分析员，SAC编号S0080511030011，SFC CE Ref: BBM220
+- [[wu-ruo-lei|吴若磊]] — 联系人（2019年报告参与）
+
+## 核心学术贡献
+
+1. 提出[[easy-ball-ce-lve-shuang-pai-ming-fa|EasyBall策略（双排名法）]]作为高容量基底策略
+2. 论证转债因子对转债的预测力远强于正股因子
+3. 揭示评级与转债风险不匹配的独特现象
+4. 开发模块化、函数式的可转债回测框架并持续迭代

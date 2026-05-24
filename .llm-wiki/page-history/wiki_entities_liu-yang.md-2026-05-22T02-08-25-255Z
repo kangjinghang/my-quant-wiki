@@ -1,0 +1,43 @@
+---
+type: entity
+title: 刘扬
+created: 2021-11-26
+updated: 2026-05-22
+tags: [人物, 分析师, 国泰君安, 资产配置]
+related: [guo-tai-jun-an-zheng-quan-liao-jing-chi-pei-zhi-tuan-dui, liao-jing-chi, guo-tai-jun-an-pei-zhi-tuan-dui, liu-ge-yin-zi-hong-guan-mo-xing, wang-he, guo-jun-jun-pei-zhi-tuan-dui, wang-da-ji, wu-cheng-wu-bo-dong-lv-fen-xi-kuang-jia, feng-ge-lun-dong, jun-zhi-fang-cha-mo-xing-mvo, feng-xian-ping-jia-mo-xing-rp]
+sources: ["[202111261558", "[202201081716", "[202204061551"]国君配置资产配置研究进入二次成长期长期配置研究思考与展望.md", "[202201081716]国君配置基于宏观因子的大类资产回报解构.md", "[202204061551]国君配置55波动率分析框架下的风格配置利用均值方差和风险平价模型实践主动.md"]
+---
+# 刘扬
+
+## 基本信息
+
+- **职位**：国泰君安证券研究所主动配置首席分析师
+- **教育背景**：马里兰大学硕士、西班牙央行货币与金融研究中心硕士
+- **从业经验**：4年资产配置研究经验
+
+## 研究领域
+
+- 多资产配置分析
+- 大类风格研判
+- 宏观因子择时
+- 宏观因子模型构建与资产回报归因
+- 全球通胀周期研究
+- 参与创建[[wu-cheng-wu-bo-dong-lv-fen-xi-kuang-jia|5×5波动率分析框架]]，在[[feng-ge-lun-dong|风格轮动]]研究中运用[[jun-zhi-fang-cha-mo-xing-mvo|均值方差模型]]和[[feng-xian-ping-jia-mo-xing-rp|风险平价模型]]。
+
+## 核心贡献
+
+作为[[guo-tai-jun-an-pei-zhi-tuan-dui|国泰君安配置团队]]的主动配置首席分析师，刘扬主导了多项核心研究：
+
+- **《资产配置研究进入"二次成长期"》报告（第一作者）**：系统阐述了资产配置四阶段演进框架和[[pei-zhi-san-yao-su|配置三要素]]方法论，主导了[[quan-qiu-tong-zhang-60-nian-chang-zhou-qi|全球通胀60年长周期]]和[[zhong-mei-zi-chan-tiao-tiao-ban-xiao-ying|中美资产跷跷板效应]]等核心分析。
+- **《基于宏观因子的大类资产回报解构》报告（第一作者）**：主导构建了[[liu-ge-yin-zi-hong-guan-mo-xing|六因子宏观模型]]框架，通过[[dong-tai-yin-zi-mo-xing-dfm|动态因子模型（DFM）]]和遍历性回归方法，系统性地将国内宏观变量与十大类资产回报建立量化联系。
+
+## 关联与合作
+
+- **所属机构**：[[guo-tai-jun-an-pei-zhi-tuan-dui|国泰君安配置团队]] / [[guo-jun-jun-pei-zhi-tuan-dui|国泰君安配置团队]]
+- **合作者**：[[wang-da-ji|王大霁]]、[[liao-jing-chi|廖静池]]、[[wang-he|王鹤]]
+
+## 关联来源
+
+- [[202111261558]国君配置资产配置研究进入二次成长期长期配置研究思考与展望]（第一作者）
+- [[202201081716]国君配置基于宏观因子的大类资产回报解构]（第一作者）
+- [[202204061551]国君配置55波动率分析框架下的风格配置利用均值方差和风险平价模型实践主动]

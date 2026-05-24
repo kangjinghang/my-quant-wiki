@@ -1,0 +1,25 @@
+---
+type: entity
+title: 申万宏源金工
+created: 2025-09-01
+updated: 2025-09-01
+tags: ["券商金工", "研究机构", "择时", "市场情绪", "资产配置", "量化研究", "券商金工团队", "申万宏源证券"]
+related: ["shen-si-yi", "jie-gou-hua-qing-xu-ze-shi", "qing-xu-wen-du-ji-jiu-ban", "quan-tian-hou-ce-lve", "chang-jing-ping-jia", "yang-jun-wen", "deng-hu", "zhi-liang-yin-zi", "roe-wen-ding-xing-yin-zi"]
+sources: ["[202508261601", "[202508271600", "[202509011600"]剔除害群之马ROE稳定性视角构建高质量选股组合质量因子新语之系列一.md"]
+---
+# 申万宏源金工
+
+申万宏源证券旗下金融工程研究团队。2025年发布"[[zhi-liang-yin-zi|质量因子]]新语"系列研究，首篇以[[roe-wen-ding-xing-yin-zi|ROE稳定性]]视角构建高质量选股组合。
+
+## 核心成员
+
+- [[yang-jun-wen|杨俊文]] — 分析师，质量因子新语系列核心作者
+- [[deng-hu|邓虎]] — 分析师，质量因子新语系列联合作者
+
+## 研究特色
+
+该团队从财务稳定性的全新视角切入质量因子研究，提出"剔除害群之马"的核心思路——不是直接预测未来ROE水平，而是通过[[cai-wu-wen-ding-xing|财务稳定性]]因子预判高ROE股票的未来ROE不下滑概率，进而构建高质量选股组合。
+
+## 与其他金工团队的比较
+
+与维基已收录的[[hua-chuang-jin-gong|华创金工]]（侧重超预期因子、形态选股）、[[kai-yuan-zheng-quan-jin-gong-tuan-dui|开源金工]]（侧重市场微观结构、高频数据低频因子）、[[zhong-jin-gu-shou|中金固收]]（侧重可转债策略）形成互补，申万宏源金工的切入点为基本面质量因子的创新构建。

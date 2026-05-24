@@ -1,0 +1,40 @@
+---
+type: entity
+title: Jarrod Wilcox
+created: 2023-12-20
+updated: 2026-05-23
+tags: [学者, 估值模型, PB-ROE, 人物, 投资理论]
+related: [mv-roe-ding-jia-mo-xing, pb-yin-zi-san-yuan-fen-jie-kuang-jia, dong-tai-pb-roe]
+sources: ["[202312201517", "[202409021153"]华安金工PB之变精细分拆新生华彩量化研究系列报告之十三.md"]
+---
+# 贾罗德·威尔科克斯（Jarrod Wilcox）
+
+## 简介
+
+投资理论研究者，PB-ROE定价模型（The P/B-ROE Valuation Model）的提出者。1984年发表开创性论文，建立了市净率（PB）与净资产收益率（ROE）之间的理论定价关系。
+
+## 核心贡献
+
+### PB-ROE定价模型
+
+提出 **ln(P/B) = ROE × T - k × T** 的理论框架，其中T为投资周期（PB收敛至常数的时间），k为区间内投资者的期望投资回报率。
+
+模型核心假设：
+- 企业增长为二阶模型
+- PB终值为1
+- 企业增速和分红率在一定时期内保持不变
+
+通过推导得出**当前PB与预期ROE正相关**的核心结论，揭示了估值（PB）与盈利能力（ROE）之间的内在正向关系。
+
+## 对后续研究的影响
+
+### 华安金工：M/V-ROE模型
+
+[[hua-an-jin-gong|华安金工]]借鉴了Wilcox的PB-ROE框架，将其扩展为[[mv-roe-ding-jia-mo-xing|M/V-ROE定价模型]]，并发现：
+- 简单rank结合方式优于回归残差法
+- ln转换对因子提升的贡献大于ROE引入
+- 模型需通过行业分域才能获得有意义的结果（全市场回归R²低于2%）
+
+### 王琦：动态PB-ROE框架
+
+[[wang-qi|王琦]]在2024年的研究中将威尔科克斯的静态框架扩展为[[dong-tai-pb-roe|动态PB-ROE]]版本，结合[[yi-zhi-yu-qi|一致预期]]数据（ROE_FY1、PB_FY1），证明了"低PB+高预期ROE"组合可同时实现高胜率与高赔率。

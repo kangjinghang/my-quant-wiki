@@ -1,0 +1,104 @@
+---
+type: entity
+title: 郭策
+created: 2020-09-11
+tags: ["量化研究员", "人物", "分析师", "中银证券", "研究员", "量化", "债券基金", "量化研究", "风格轮动", "ESG", "多因子选股"]
+related: ["zhong-yin-liang-hua-tuan-dui", "gui-mo-xiao-ying", "zhi-shu-zeng-qiang-ce-lue", "barra-cne5-mo-xing", "hu-shen-300-zhi-shu", "liang-hua-yu-zhu-guan-fen-xi-de-dui-li-tong-yi", "xing-ye-lun-dong", "huang-meng-jia", "li-teng", "zhai-ji-shou-yi-chai-jie-mo-xing", "feng-ge-lun-dong", "ying-li-yu-qi-bu-ke-xian-xing-wai-tui", "zhong-yin-liang-hua", "luo-yu-shan", "esg-zong-he-ping-jia-yin-zi", "zhai-ji-xin-yong-cai-lei-shi-bie", "chao-e-shou-yi-hui-che-fa", "yi-chang-zhi-fa", "liang-duan-suo-jin-fa", "fen-shu-yan-chang-ji-zhi", "zhai-ji-cai-lei-shi-bie-mo-xing", "xing-zhuang-ju-li-fa", "fu-he-da-fen-fa", "gao-jing-qi-hang-ye-lun-dong-ce-lue", "sheng-yu-shou-yi-mo-xing", "xiang-dui-gu-zhi-pao-mo", "cai-bao-yin-zi-gou-jian-kuang-jia", "yin-zi-ju-lei-you-xuan", "pb-roe-zhong-xing-hua", "gao-pin-zhai-ji-pai-lei-xi-tong"]
+sources: ["[202009111816", "[202011040800", "[202101060800", "[202102191748", "[202107132204", "[202107160936", "[202109300908", "[202110072139", "[202110172030", "[202202071943", "[202206052130", "[202206081947", "[202206182243", "[202208101221", "[202208172102", "[202208251200"]", "[202208251200]"]
+updated: 2026-05-22
+---
+
+# 郭策
+
+[[zhong-yin-liang-hua-tuan-dui|中银量化团队]]核心研究员、署名分析师，与[[huang-meng-jia|黄梦佳]]、[[li-teng|李腾]]、[[luo-yu-shan|骆昱杉]]等团队成员合作撰写系列研究报告。中银量化团队风格轮动研究的核心贡献者，亦是中银量化债基深度系列报告及多因子选股系列报告的核心作者之一。
+
+## 研究方向
+
+### 指数增强策略
+
+指数增强系列研究报告的署名作者，代表性工作为基于[[hu-shen-300-zhi-shu|沪深300]][[gui-mo-xiao-ying|规模效应]]的双因子[[zhi-shu-zeng-qiang-ce-lue|指数增强策略]]研究。
+
+### [[barra-cne5-mo-xing|Barra CNE5模型]]深度解读
+
+[[barra-cne5-mo-xing|Barra CNE5模型]]系列深度解读研究的主要作者。研究覆盖内容包括：
+
+- Barra模型核心框架解析
+- 与Fama多因子模型的比较
+- 异常值处理
+- 空值填补
+- 半衰期计算
+- 因子中性化等重难点技术细节
+
+### 多因子选股与财报因子
+
+中银量化多因子选股系列报告的主要作者，侧重基本面量化，关注财报信息的深度挖掘与提纯。核心贡献包括：
+
+- 提出[[cai-bao-yin-zi-gou-jian-kuang-jia|财报因子构建三大核心思想]]，系统改进传统财报因子
+- 将无监督学习聚类方法引入因子优选，提出凝聚层次聚类+改进轮廓系数的[[yin-zi-ju-lei-you-xuan|因子聚类优选]]框架
+- 提出[[pb-roe-zhong-xing-hua|PB-ROE中性化]]方法，在盈利因子中引入估值控制变量
+
+### [[xing-ye-lun-dong|行业轮动]]与多策略配置
+
+[[xing-ye-lun-dong|行业轮动]]系列报告的明确署名作者，研究覆盖：
+
+- [[xing-ye-lun-dong|行业轮动]]的方法论与底层逻辑架构
+- 多策略配置理论
+- 策略生命周期与周期性失效研究
+- 外资资金流分析及基于外资"资金特征"的行业优选策略
+
+其中，《基于外资"资金特征"的行业优选策略》系列与[[huang-meng-jia|黄梦佳]]合作完成。
+
+在行业轮动系列第五篇中，系统构建了基于[[sheng-yu-shou-yi-mo-xing|剩余收益模型]]的估值泡沫测算框架，提出[[xiang-dui-gu-zhi-pao-mo|相对估值泡沫]]（RVB）概念，并成功应用于[[gao-jing-qi-hang-ye-lun-dong-ce-lue|高景气行业轮动策略]]的风控增强。
+
+### [[feng-ge-lun-dong|风格轮动]]
+
+"解密A股[[feng-ge-lun-dong|风格轮动]]"系列专题报告的主笔作者与核心贡献者。该系列涵盖主观判定框架（上篇、中篇）及定量模型构建（下篇），2021年发布：
+
+- **上篇**：搭建风格轮动双轮驱动框架（盈利+估值）
+- **中篇**：构建基于宏观流动性与盈利预期的分析框架，核心发现包括：
+  - 提出2013年后A股风格收益由相对估值主导而非相对盈利主导的核心论断
+  - 系统验证了[[ying-li-yu-qi-bu-ke-xian-xing-wai-tui|历史盈利无法线性外推未来盈利]]的统计证据
+  - 构建基于M2-名义GDP等宏观指标的流动性→盈利预期传导分析框架
+- **下篇**：定量模型构建，完成从主观判定框架到量化建模的闭环
+
+### ESG量化选股增强策略
+
+与[[luo-yu-shan|骆昱杉]]合作完成基于ESG视角的量化选股增强策略研究（2022年2月），覆盖因子有效性检验、全市场优选策略、[[zhi-shu-zeng-qiang-ce-lue|指数增强策略]]及ESG整合投资策略等多个方向。该研究属于[[zhong-yin-liang-hua|中银量化]]主题选股系列，核心围绕[[esg-zong-he-ping-jia-yin-zi|ESG综合评价因子]]展开。
+
+### 量化投资方法论反思
+
+《[[liang-hua-yu-zhu-guan-fen-xi-de-dui-li-tong-yi|量化与主观思考的对立与统一]]》一文作者，从更高维度审视量化研究的本质局限性，关注以下方向：
+
+- 量化投资方法论反思
+- 量化与主观分析的互补框架
+- 因果推断在量化建模中的应用前景
+
+### 债券基金研究
+
+与[[li-teng|李腾]]联合署名发表了基金研究系列报告。其研究聚焦于债券基金的业绩归因方法创新与公募基金信用风险评估，提出了基于财务报表的[[zhai-ji-shou-yi-chai-jie-mo-xing|债基收益拆解模型]]。
+
+此外，与[[li-teng|李腾]]共同撰写了"如何高频识别债基的信用踩雷情况"系列研究（中银债基深度第四至六篇），该系列构建了基于债券估值高频异常波动的债基信用风险测算体系。其中债基深度（五）系统提出了[[chao-e-shou-yi-hui-che-fa|超额收益回撤法]]（最大回撤法）与[[yi-chang-zhi-fa|异常值法]]两大踩雷识别算法，以及[[liang-duan-suo-jin-fa|两端缩进法]]和[[fen-shu-yan-chang-ji-zhi|分数延长机制]]等核心数据处理技术。后续研究进一步引入[[xing-zhuang-ju-li-fa|形状距离法]]及[[fu-he-da-fen-fa|复合打分法]]，与[[li-teng|李腾]]共同参与构建了完整的[[zhai-ji-cai-lei-shi-bie-mo-xing|债基踩雷识别模型]]体系，属于[[zhai-ji-xin-yong-cai-lei-shi-bie|债基信用踩雷识别]]研究的核心署名作者之一。
+
+在此基础上，与[[li-teng|李腾]]共同研发了[[gao-pin-zhai-ji-pai-lei-xi-tong|高频债基排雷系统]]的V2.0升级版本，作为联合作者参与撰写《高频债基排雷系统V2.0》（中银债基研究深度七）报告。
+
+## 研究风格
+
+郭策的研究风格兼具技术深度与哲学思辨。一方面在Barra模型、指数增强、多因子选股、行业轮动、风格轮动、ESG量化选股、固定收益量化研究等技术领域有扎实的因子建模与策略研发工作；另一方面也注重逻辑推理，关注量化建模的认识论根基问题。其方法论反思类文章不涉及具体建模方法论或投资策略展示，而是从更高维度审视量化研究的本质局限性，在券商金工研究中属于较为独特的方向。
+
+在基本面量化方面，侧重财报信息的深度挖掘与提纯，与市场微观结构流派的量化研究形成互补。
+
+## 代表文献
+
+- Barra CNE5模型系列深度解读
+- 指数增强系列研究报告
+- 《财报因子构建框架初探——中银量化多因子选股系列一》（2022年8月）
+- 《[[liang-hua-yu-zhu-guan-fen-xi-de-dui-li-tong-yi|量化与主观思考的对立与统一]]》
+- [[xing-ye-lun-dong|行业轮动]]系列（一）：以配置的理念做行业轮动（2021年2月）
+- 《基于外资"资金特征"的行业优选策略》系列（2021年7月，与[[huang-meng-jia|黄梦佳]]合作）
+- 《重磅深度：规避估值泡沫的高景气行业轮动策略》（中银量化行业轮动深度五，2022年8月）
+- 《中银债基研究深度（一）：债基收益来源的拆解方法》（2021年7月，与[[li-teng|李腾]]合作）
+- 《如何高频识别债基的信用踩雷情况》系列（中银债基深度第四至六篇，与[[li-teng|李腾]]合作）
+- 《解密A股[[feng-ge-lun-dong|风格轮动]]》系列（上中下三篇，2021年9月）
+- 《中银量化主题选股系列：基于ESG视角的量化选股增强策略》（2022年2月，与[[luo-yu-shan|骆昱杉]]合作）
+- 《如何使用形态距离模型高频识别公募债基踩雷以及多方法复合比较》（中银量化债基深度，与[[li-teng|李腾]]合作）
+- 《[[gao-pin-zhai-ji-pai-lei-xi-tong|高频债基排雷系统V2.0]]》（中银债基研究深度七，2022年8月，与[[li-teng|李腾]]合作）

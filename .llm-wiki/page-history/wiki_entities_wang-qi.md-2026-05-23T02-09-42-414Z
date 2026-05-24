@@ -1,0 +1,131 @@
+---
+type: entity
+title: 王琦
+created: 2022-01-28
+updated: 2026-05-23
+tags:
+  - 分析师
+  - 东北证券
+  - 金融工程
+  - 因子投资
+  - 人物
+  - 首席分析师
+  - 因子选股
+  - 东北金工
+  - FOF
+  - 大语言模型
+  - 量化研究
+  - 券商分析师
+related:
+  - dong-bei-jin-gong
+  - yin-zi-shou-yi-bian-qian
+  - dong-bei-zheng-quan-jin-rong-gong-cheng-tuan-dui
+  - jia-ying
+  - ji-qi-xue-xi-liang-hua-fang-fa-lun
+  - dong-bei-zheng-quan-jin-gong-zu
+  - gu-zhi-chong-gou
+  - xing-ye-jing-qi-lun-dong-ce-lue
+  - dong-bei-zheng-quan-jin-gong-tuan-dui
+  - li-yan
+  - hang-ye-yong-ji-du
+  - dong-bei-jin-gong-wang-qi-tuan-dui
+  - yin-zi-jian-yan-liu-cheng
+  - zhang-dong-liang
+  - zhen-shi-ying-yu-guan-li
+  - yi-chang-jing-ying-xian-jin-liu-yin-zi
+  - ab-cfo-yin-zi
+  - dong-bei-zheng-quan-jin-gong
+  - xing-ye-lun-dong
+  - lu-jing-dong-liang-yin-zi
+  - yong-ji-du-yin-zi-xu-guan-guo-lv
+  - ye-wu-dong-liang-yin-zi
+  - uoidr-yin-zi
+  - signature-lu-jing-qian-ming
+  - logsig-rnn-mo-xing
+  - wang-guo-xin
+  - liu-yu-heng
+  - da-yu-yan-mo-xing
+  - da-yu-yan-mo-xing-llm
+  - logsig-alpha-yin-zi-sheng-cheng-mo-xing
+  - ri-nei-cheng-jiao-liang-fen-bu-yin-zi
+  - te-zhi-ying-li-neng-li-yin-zi
+sources: ["[202201281404", "[202208091706", "[202208181223", "[202209012141", "[202209231631", "[202211071013", "[202301041958", "[202303161741", "[202305221251", "[202306021946", "[202309081858", "[202311151040", "[202311161714", "[202311302200", "[202312012131"]日内成交量分布因子及LogsigAlpha因子生成因子选股系列之六.md", "[202312012131]特质盈利能力因子因子选股系列之七.md"]
+---
+# 王琦
+
+## 基本信息
+
+- **机构**：东北证券股份有限公司上海证券研究咨询分公司（东北证券研究所）
+- **职称**：[[dong-bei-zheng-quan-jin-rong-gong-cheng-tuan-dui|东北证券金融工程团队]] / [[dong-bei-zheng-quan-jin-gong-zu|东北证券金融工程组]] / [[dong-bei-jin-gong-wang-qi-tuan-dui|东北金工（王琦团队）]] / [[dong-bei-jin-gong|东北金工]]首席分析师（团队负责人）
+- **执业编号**：S0550521100001
+- **邮箱**：wangqi_0536@nesc.cn / wangqi_5636@nesc.cn
+
+## 教育背景
+
+- 帝国理工学院数学与金融荣誉硕士
+- 南开大学统计学学士
+
+## 职业经历
+
+- **兴业财富资产管理有限公司**：曾任FOF投资经理，具有资产管理实务经验
+- **东北证券研究所**：2021年加入，现任金融工程首席分析师
+
+## 研究领域与贡献
+
+### 多因子投资与因子研究
+
+专注于A股多因子投资体系的系统性研究，是"因子选股系列"报告（已发布至第七篇）的核心作者：
+
+- 将A股历史制度变迁与因子收益表现建立关联分析框架，代表作《[[yin-zi-shou-yi-bian-qian|激宕20年，A股因子收益变迁]]》对7大类15个因子进行了自1995年以来的长周期回溯
+- A股特有的盈余管理行为显著影响财务因子质量
+- 主持发布"因子选股系列"研究报告，首篇从资产定价理论出发，系统构建了涵盖收益模型、风险模型和[[yin-zi-jian-yan-liu-cheng|因子检验流程]]的完整量化研究框架，并对A股市场常见风格因子进行了十年维度的实证检验
+- 主导[[zhen-shi-ying-yu-guan-li|真实盈余管理]]因子系列研究，构建了[[ab-cfo-yin-zi|ABCFO异常现金流因子]]体系
+- 作为第一作者发布因子选股系列之二《基于异常现金流模型的真实盈余管理因子（一）》及系列之三《基于异常现金流模型的真实盈余管理因子（二）》，基于真实盈余管理的[[yi-chang-jing-ying-xian-jin-liu-yin-zi|异常经营现金流因子]]研究，系统验证了三种学术模型在A股市场的选股有效性，发现季度因子在中证800中多空年化收益达14.63%，夏普比率1.67
+- 作为核心作者主导[[zhu-ying-ye-wu-chai-fen|主营业务拆分]]选股因子系列研究，构建了[[ye-wu-dong-liang-yin-zi|业务动量因子]]和业务残余波动率因子
+- 高频数据下已实现高阶矩因子的构建与改进
+- [[vov-xiao-ying|VOV效应]]在A股市场的系统验证
+- [[uoidr-yin-zi|UOIDR因子]]（特异性风险不确定性合成因子）的提出与实证
+- 特异性收益在风险因子构建中的应用方法
+- 系统性构建[[ri-nei-cheng-jiao-liang-fen-bu-yin-zi|日内成交量分布因子]]体系
+- 提出[[te-zhi-ying-li-neng-li-yin-zi|特质盈利能力因子]]——因子选股系列之七（2023年12月），通过[[ling-hui-gui|岭回归]]剥离盈利共性因素构建特质盈利能力因子
+
+### 机器学习与人工智能量化方法论
+
+- 系统性提出[[ji-qi-xue-xi-liang-hua-fang-fa-lun|机器学习量化方法论]]的三分框架（模型驱动、数据驱动、两者结合）
+- 主导东北金工机器学习选股系列研究报告
+- 主导ResGAT图神经网络选股模型的设计与验证
+- 将Signature与Log-signature方法系统引入A股高频数据低频化处理及选股，提出基于[[logsig-rnn-mo-xing|Logsig-RNN]]的深度学习因子构建方法
+- 系统探索[[signature-lu-jing-qian-ming|Signature方法]]与粗糙路径理论在金融高频数据低频化处理及选股中的应用
+- 提出[[logsig-alpha-yin-zi-sheng-cheng-mo-xing|Logsig-Alpha因子生成模型]]
+- 拓展[[da-yu-yan-mo-xing|大语言模型]]（[[da-yu-yan-mo-xing-llm|LLM]]）在量化投资中的应用研究，与[[liu-yu-heng|刘昱亨]]合著《从RNN到ChatGPT：大模型的发展与应用》系列报告，系统梳理大语言模型技术演进及量化投资应用前景
+
+### 行业轮动与估值模型
+
+行业轮动系列报告的核心作者，从量价视角构建行业配置模型：
+
+- 提出基于景气度+动态估值的轮动增强框架
+- 将传统简单动量改进为多维度结构化动量因子体系，提出[[lu-jing-dong-liang-yin-zi|路径动量因子]]等方法论创新
+- [[gu-zhi-chong-gou|估值重构]]方法的核心设计者，利用赛道营收拆分解决同行业不同业务构成导致的估值差异问题
+- 公允市盈率法的设计者，将剩余收益估值模型与个股差异化折现率相结合
+- [[xing-ye-jing-qi-lun-dong-ce-lue|行业景气轮动策略]]的设计者，以分析师一致预期盈利增速边际上修为核心信号
+
+### 行业拥挤度框架
+
+- 作为东北证券金融工程团队负责人，领导团队构建了基于量价视角的多维[[hang-ye-yong-ji-du|行业拥挤度]]指标体系
+- 指标体系涵盖趋势跟踪、微观结构补充、行业间比较三大类因子
+- 提出[[yong-ji-du-yin-zi-xu-guan-guo-lv|拥挤度序贯过滤]]方法
+
+### 量化择时与技术指标评价
+
+- 涵盖量化择时、技术指标系统性评价等领域
+- 主导了32个技术指标在宽基指数上择时能力的系统研究，构建了参数稳定性、样本外有效性、信号有效性、牛熊市情景分析四维评价体系
+
+## 研究风格
+
+其研究风格兼具数学严谨性与实务可操作性，将学术前沿的波动率不确定性理论、粗糙路径理论及深度学习技术成功应用于A股因子投资实践。
+
+## 核心观点
+
+- 因子收益与市场制度变革和投资者结构高度相关
+- 因子属性非固定，[[alpha-yin-zi-yu-feng-xian-yin-zi-zhuan-huan|Alpha因子与风险因子可相互转换]]
+- "不显著≠无效"，观察年限局限是判断因子有效性时的重要考量

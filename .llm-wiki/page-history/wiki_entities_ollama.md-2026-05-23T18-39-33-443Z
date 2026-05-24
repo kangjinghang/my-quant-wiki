@@ -1,0 +1,43 @@
+---
+type: entity
+title: ollama框架
+created: 2024-04-29
+updated: 2026-05-23
+tags: [LLM部署, 开源, Docker, 本地化, AI工具, 开源框架, 模型部署, 大语言模型]
+related: [mixtral-mo-xing, langchain-kuang-jia, deepseek-r1, ben-di-hua-da-mo-xing-bu-shu, graphrag]
+sources: ["[202404291611", "[202502261306"]中信建投金工及基金研究逐鹿Alpha专题报告二十基于数亿新闻上下文的本地.md", "[202502261306]广发金工从知识库到知识图谱DeepSeekGraphRAG.md"]
+---
+# Ollama
+
+一个发展较早的开源大语言模型本地化部署框架，通过命令行形式或Docker容器技术可快速部署、微调各类大模型，显著降低部署大型语言模型的技术门槛，适用于有一定技术基础的用户。
+
+## 核心特性
+
+- **简洁安装**：访问ollama.com下载适合操作系统的终端即可完成安装
+- **命令行部署**：在cmd中直接输入命令如`ollama run deepseek-r1:32b`即可下载运行
+- **内置多模型**：支持Llama2、Gemma、Mistral、Mixtral、Qwen、Yi、DeepSeek等多种开源大模型
+- **Modelfile管理**：支持通过Modelfile文件管理和执行本地下载的模型
+- **端口服务**：本地默认端口为11434，其他应用可通过`http://localhost:11434/v1`调用
+- **API兼容**：兼容OpenAI函数接口，支持API调用
+- **RAG支持**：可结合open-webui实现简单RAG功能
+
+## 与替代方案对比
+
+- **LM Studio**：提供更广泛的UI界面和功能，但不开源
+- **HuggingFace + Transformers**：需要通过代码形式调用，灵活性更高但门槛也更高
+
+## 在金融工程研究中的应用
+
+### 中信建投研究（2024）
+- 部署[[mixtral-mo-xing|Mixtral-8x7B]]作为核心推理模型
+- 提供本地API接口供[[langchain-kuang-jia|LangChain]]调用
+- 与云端GPT-4-Turbo形成本地vs云端的对比实验
+
+### 广发金工研究（2025）
+- 使用Ollama部署[[deepseek-r1|DeepSeek]]系列模型
+- 作为[[graphrag|GraphRAG]]框架的底座推理引擎
+- 实现本地化的金融研报知识图谱构建
+
+## 注意事项
+
+报告发现Gemma、Llama2等模型在结构化金融任务中未能按要求输出有效结果，说明不同LLM在量化策略应用中的可靠性差异显著，选择模型时需充分测试其在特定任务上的表现。

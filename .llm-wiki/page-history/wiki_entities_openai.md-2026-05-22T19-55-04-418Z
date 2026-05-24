@@ -1,0 +1,44 @@
+---
+type: entity
+title: OpenAI
+created: 2022-12-18
+updated: 2026-05-22
+tags: ["组织", "人工智能", "NLP", "大语言模型", "研究机构"]
+related: ["transformer-jia-gou", "yu-xun-lian-yu-yan-mo-xing", "bert-mo-xing", "gpt-xi-lie-mo-xing", "rlhf", "chatgpt", "kuo-san-mo-xing"]
+sources: ["[202212181100", "[202303261005"]华泰金工NLP综述勾勒AI语义理解的轨迹.md", "[202303261005]华泰金工GPT量化投资.md"]
+---
+# OpenAI
+
+美国人工智能研究实验室，由Sam Altman、Elon Musk等人于2015年创立，是[[gpt-xi-lie-mo-xing|GPT系列模型]]及ChatGPT的开发机构。
+
+## 在NLP发展中的地位
+
+OpenAI在NLP第三阶段（预训练语言模型时代）扮演了关键角色，2018至2023年间陆续推出四代GPT模型，参数规模从GPT的1.17亿增长至GPT-3的1750亿（GPT-4参数量未公开），逐步从预训练+微调范式演进至[[few-shot-zero-shot-xue-xi|Few-shot]]免微调范式。
+
+### GPT系列模型演进
+
+- **GPT（2018）：** 首次将[[transformer-jia-gou|Transformer]]应用于语言模型，摒弃RNN架构，采用"无监督预训练+有监督微调"两阶段范式，使用BooksCorpus数据集训练，参数量1.17亿
+- **GPT-2（2019）：** 提出零样本多任务学习理念，构建40G高质量语料库WebText，参数量达15亿（BERT的5倍），文本生成能力远超同期模型
+- **GPT-3（2020）：** 参数量1750亿，使用45TB数据训练，在不微调情况下于多个NLP基准达到SOTA性能
+- **GPT-4（2023）：** 参数量未公开，首次实现多模态（文本+图像），为[[da-mo-xing-ou-he|大模型耦合]]提供了技术基础
+
+## 技术路线特征
+
+OpenAI坚持使用**单向自回归语言模型**架构，与Google的BERT双向自编码路线形成对比。GPT系列的核心思想是：当模型足够复杂、语料足够大时，无需微调即可直接完成下游任务。
+
+## 关键产品与技术
+
+- **InstructGPT：** 引入[[rlhf|RLHF]]（基于人类反馈的强化学习）训练方法，使模型输出与人类意图对齐
+- **ChatGPT：** 基于GPT-3.5，使用RLHF训练的人机对话模型
+- **DALL·E：** 文本图像生成工具，DALL·E 1使用VQ-VAE，DALL·E 2使用[[kuo-san-mo-xing|扩散模型]]
+
+## 与量化投资的关系
+
+OpenAI的GPT系列模型在语言生成领域取得突破性成就，但华泰金工指出其高信噪比生成能力与量化投资的低信噪比预测需求存在方法论差异。
+
+## 关联模型与技术
+
+- [[bert-mo-xing|BERT]]（Google）——双向自编码路线的代表，与GPT形成对比
+- [[transformer-jia-gou|Transformer]]——GPT系列的底层架构基础
+- [[rlhf|RLHF]]——对齐人类意图的关键训练方法
+- [[gpt-xi-lie-mo-xing|GPT系列模型]]——OpenAI核心产品线

@@ -1,0 +1,32 @@
+---
+type: entity
+title: 中金固收
+created: 2019-05-19
+updated: 2022-12-08
+tags: ["研究团队", "中金公司", "固定收益", "可转债", "量化", "量化研究", "机构", "券商研究团队", "组织"]
+related: ["yang-bing", "fang-duo", "ji-jiang-fan", "ke-zhuan-zhai-ding-jia-mo-xing", "dong-bei-gu-shou", "hua-chuang-jin-gong", "ke-zhuan-zhai", "ke-zhuan-zhai-ce-lve-hui-ce-kuang-jia", "wu-ruo-lei", "chen-jian-heng", "xin-quan-ding-wei-fang-fa", "luo-fan", "zhang-yi-chi", "dong-xu", "fan-yang-yang", "guo-zhai-qi-huo-ding-dan-liu-jiao-yi-ce-lue"]
+sources: ["[201811221706", "[201905191753"]中金固收可转债简易的转债策略测试框架以及python实现方法201905.md", "[201907291729]中金固收可转债转债基金择时择券能力如何区分及Python实现方法2019.md", "[202212082202]中金固收量化国债期货订单流交易策略初探固收量化探索系列.md"]
+---
+# 中金固收
+
+中金公司旗下固定收益研究团队，覆盖可转债交易策略回测框架、基金归因分析及国债期货微观交易策略等领域。
+
+## 研究方向
+
+### 可转债量化（2019年）
+- [[ke-zhuan-zhai-ce-lve-hui-ce-kuang-jia|可转债策略回测框架]]：模块化Python代码结构，含初始化、循环调仓和净值计算三大模块
+- [[zhuan-zhai-ji-jin-gui-yin-fen-xi|转债基金归因分析]]：基于[[cl-gui-yin-mo-xing|CL模型]]拆分基金择时与择券能力
+
+### 固收量化探索系列（2022年）
+- [[guo-zhai-qi-huo-ding-dan-liu-jiao-yi-ce-lue|国债期货订单流交易策略]]：首次将[[ding-dan-liu-jiao-yi|订单流交易]]方法引入国债期货，基于盘口切片数据估算主动买卖量，构建订单失衡堆积日内趋势跟踪策略
+
+## 核心团队成员
+
+- **陈健恒** — 分析员，可转债策略及国债期货订单流研究联合作者
+- **杨冰** — 分析员，可转债策略回测框架联合作者
+- **房铎** — 联系人，可转债策略回测框架联合作者
+- **姬江帆** — 分析员，可转债策略回测框架联合作者
+- **吴若磊** — 联系人，转债基金归因分析联合作者
+- **张亦弛** — 联系人，国债期货订单流策略核心作者
+- **东旭** — 分析员，国债期货订单流策略联合作者
+- **范阳阳** — 分析员，国债期货订单流策略联合作者
